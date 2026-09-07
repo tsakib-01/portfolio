@@ -46,12 +46,12 @@ export default function Projects() {
       live: 'https://simplenoteapp-delta.vercel.app/'
     },
     {
-      title: 'Task Management App',
-      description: 'Collaborative task management tool with real-time updates, team features, and deadline tracking. Designed for productivity and team collaboration.',
-      image: 'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&auto=format&fit=crop',
-      tech: ['React', 'Firebase', 'Tailwind CSS'],
-      github: 'https://github.com',
-      live: 'https://example.com'
+      title: 'SnapDoc',
+      description: 'Ultra-fast, privacy-first online tools to compress, resize, convert images, and merge & split PDFs with 100% in-memory processing.',
+      image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&auto=format&fit=crop',
+      tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Web APIs'],
+      github: null,
+      live: 'https://snapdoc-three.vercel.app/'
     },
     {
       title: 'Weather Dashboard',
@@ -66,14 +66,6 @@ export default function Projects() {
       description: 'AI-powered portfolio builder that helps developers create stunning portfolios in minutes. Includes templates and customization options.',
       image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop',
       tech: ['Next.js', 'OpenAI API', 'Prisma'],
-      github: 'https://github.com',
-      live: 'https://example.com'
-    },
-    {
-      title: 'Fitness Tracker',
-      description: 'Comprehensive fitness tracking app with workout plans, progress charts, and nutrition tracking. Helps users achieve their fitness goals.',
-      image: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&auto=format&fit=crop',
-      tech: ['React Native', 'Node.js', 'MongoDB'],
       github: 'https://github.com',
       live: 'https://example.com'
     }
