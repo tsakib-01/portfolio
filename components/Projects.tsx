@@ -56,7 +56,7 @@ export default function Projects() {
     {
       title: 'JPGEASY',
       description: 'Ultra-fast, privacy-first online tools to compress, resize, convert images, merge & split PDFs, e-sign documents, and chat with PDF with 100% in-memory processing.',
-      image: 'https://jpgeasy.com/logo.png',
+      image: '/jpgeasy.jpg',
       tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Web APIs'],
       github: null,
       live: 'https://jpgeasy.com/'
@@ -64,7 +64,7 @@ export default function Projects() {
     {
       title: 'PawTrusty',
       description: 'Evidence-based veterinary calculators and pet food safety recall directory for dogs and cats, built on AVMA, WSAVA, AAHA & Merck Veterinary Manual literature.',
-      image: 'https://pawtrusty.com/images/logo-pawtrusty.png',
+      image: '/pawtrusty.jpg',
       tech: ['Next.js', 'TypeScript', 'Tailwind CSS'],
       github: null,
       live: 'https://pawtrusty.com/'
